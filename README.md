@@ -1,5 +1,6 @@
 # Geometric Transformations Using OpenCV
-
+### Name : Titus Ratna Kumar Karivella 
+### Register number : 212224230292
 ---
 
 ## Aim
@@ -71,10 +72,8 @@ Read the input image in color mode.
 
 ##  Program
 
-### Developed By:
-**Name:** SAIPRASATH P
-
-### Register No:212224230238
+### Name : Titus Ratna Kumar Karivella 
+### Register number : 212224230292
 
 ---
 
